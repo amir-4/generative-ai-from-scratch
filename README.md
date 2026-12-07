@@ -17,7 +17,7 @@ After building a foundation in Data Analysis, Machine Learning, Deep Learning, a
 
 This repository is where I put that curiosity into practice.
 
-It's a collection of implementations, experiments, mathematical concepts, practical projects, and lessons learned while exploring Generative AI — starting with simple language models and gradually working toward more advanced, real-world AI systems.
+It's a collection of implementations, experiments, mathematical concepts, practical projects, and lessons learned while exploring Generative AI starting with simple language models and gradually working toward more advanced, real-world AI systems.
 
 Some experiments will work. Others won't. Both are worth documenting.
 

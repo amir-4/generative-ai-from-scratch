@@ -411,51 +411,6 @@ I'll also document unsuccessful experiments, unexpected results, and limitations
 
 ---
 
-## 🚀 Getting Started
-
-If you'd like to explore the implementations or run the experiments yourself, start by cloning the repository.
-
-```bash
-git clone https://github.com/YOUR_USERNAME/generative-ai-from-scratch.git
-
-cd generative-ai-from-scratch
-```
-
-Create a virtual environment:
-
-```bash
-python -m venv .venv
-```
-
-**Windows:**
-
-```bash
-.venv\Scripts\activate
-```
-
-**Linux / macOS:**
-
-```bash
-source .venv/bin/activate
-```
-
-Once the dependency file is available, install the required packages:
-
-```bash
-pip install -r requirements.txt
-```
-
-For notebook-based implementations:
-
-```bash
-jupyter notebook
-```
-
-Feel free to explore any completed module that interests you.
-
-Some projects may require additional dependencies, API keys, or GPU resources. I'll include specific setup instructions within those projects.
-
----
 
 ## 📚 Resources I'm Learning From
 

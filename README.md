@@ -47,8 +47,8 @@ I'm approaching Generative AI one building block at a time. Each stage builds on
 
 | Phase | What I'll Explore | Progress |
 |---|---|---|
-| 01 | Generative AI Foundations & Language Modeling | 🟡 In Progress |
-| 02 | Tokenization & Embeddings | ⚪ Planned |
+| 01 | Generative AI Foundations & Language Modeling | 🔴 Done |
+| 02 | Tokenization & Embeddings | 🟡 In Progress |
 | 03 | Attention & Transformer Architecture | ⚪ Planned |
 | 04 | Large Language Models & GPT | ⚪ Planned |
 | 05 | Prompt Engineering & LLM APIs | ⚪ Planned |
